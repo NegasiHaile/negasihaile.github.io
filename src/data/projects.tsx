@@ -33,37 +33,37 @@ export const projects = [
     title: "ELENA AI",
     description: (
       <>
-        ELENA AI measures how well AI works for African languages, judged by
-        the people who speak them. It is a blind, human evaluation arena and
+        ELENA AI measures how well AI works for African languages, judged by the
+        people who speak them. It is a blind, human evaluation arena and
         leaderboard for three tasks: <b>machine translation (MT)</b>,{" "}
         <b>speech recognition (ASR)</b> and <b>speech synthesis (TTS)</b>.
         <br />
         <br />
         A round works like this. The evaluator types text, records or uploads
-        audio, or picks a built-in sample. Two or three open models are chosen
-        at random and their outputs appear anonymously as Model A, B and C.
-        The evaluator ranks them, gives each a 1–5 score and picks the domain.
-        Only after submitting are the model names revealed.
+        audio, or picks a built-in sample. Two or three models are chosen at
+        random and their outputs appear anonymously as Model A, B and C. The
+        evaluator ranks them, gives each a 1–5 score and picks the domain. Only
+        after submitting are the model names revealed.
         <br />
         <br />
         Each ranking is counted as pairwise results between the outputs and
         scored with Elo (start 1000, K=16). The leaderboard shows rating,
         average score, win rate, first-place count, votes and license, and can
         be filtered by task, source and target language, and 13 domains:
-        General, Health, Education, Agriculture, Sport, Culture, News,
-        Politics, Tech, Legal, Construction, Business and Environment. Models
-        with fewer than five votes in a view stay provisional and unranked.
+        General, Health, Education, Agriculture, Sport, Culture, News, Politics,
+        Tech, Legal, Construction, Business and Environment. Models with fewer
+        than five votes in a view stay provisional and unranked.
         <br />
         <br />
         Every round also leaves a graded example (input, anonymous outputs,
-        ranking, scores and domain), so the votes build an evaluation
-        benchmark grounded in native-speaker judgement. A private
-        benchmarking service is planned alongside it: held-out test sets that
-        are never published, so they cannot leak into training data.
+        ranking, scores and domain), so the votes build an evaluation benchmark
+        grounded in native-speaker judgement. A private benchmarking service is
+        planned alongside it: held-out test sets that are never published, so
+        they cannot leak into training data.
         <br />
         <br />
-        The site is currently a static demo: model outputs are placeholders,
-        and votes and the leaderboard are saved only in the visitor’s browser.
+        The site is currently a static demo: model outputs are placeholders, and
+        votes and the leaderboard are saved only in the visitor’s browser.
       </>
     ),
     pinned: true,
@@ -141,7 +141,8 @@ export const projects = [
         , retrospectively collected from
         <b>
           {" "}
-          10 healthcare institutions in Ethiopia studied between 2015 and 2024{" "}
+          10 healthcare institutions in Ethiopia studied between 2015 and
+          2024{" "}
         </b>
         . The dataset includes 31,939 images paired with corresponding radiology
         reports and 11,806 manually annotated images by 11 radiology experts
@@ -250,18 +251,17 @@ export const projects = [
     title: "EthioAI Hub",
     description: (
       <>
-        EthioAI Hub is a searchable catalog of machine learning{" "}
-        <b>datasets</b> and <b>models</b> for Ethiopian languages. These
-        resources are usually spread across GitHub, Hugging Face and data
-        portals; the hub brings them together on one page so they are easy to
-        find.
+        EthioAI Hub is a searchable catalog of machine learning <b>datasets</b>{" "}
+        and <b>models</b> for Ethiopian languages. These resources are usually
+        spread across GitHub, Hugging Face and data portals; the hub brings them
+        together on one page so they are easy to find.
         <br />
         <br />
-        Each dataset or model is a card with its name, its type, topic tags
-        such as Health, Politics, Religion or LLM, a short description, the
-        year, and direct links to where it lives: the GitHub repository, the
-        Hugging Face page, or a data portal such as NIH. When a dataset or
-        model comes with a research paper, the card links to the paper too.
+        Each dataset or model is a card with its name, its type, topic tags such
+        as Health, Politics, Religion or LLM, a short description, the year, and
+        direct links to where it lives: the GitHub repository, the Hugging Face
+        page, or a data portal such as NIH. When a dataset or model comes with a
+        research paper, the card links to the paper too.
         <br />
         <br />
         Visitors can search by keyword or filter the list by category. Current
@@ -272,8 +272,8 @@ export const projects = [
         benchmark for Amharic, Tigrinya and Afan Oromo.
         <br />
         <br />
-        The goal is to make Ethiopian datasets and models easy to find and
-        reuse for researchers, students and practitioners.
+        The goal is to make Ethiopian datasets and models easy to find and reuse
+        for researchers, students and practitioners.
       </>
     ),
     pinned: true, // true/false

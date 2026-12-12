@@ -3,29 +3,23 @@
 import Link from "next/link";
 import React from "react";
 import { usePathname } from "next/navigation"; // Import usePathname to get the current route
-import { IconBook, IconProjects, IconClipbaordDocument } from "@/utils/icons";
+import { IconBook, IconProjects } from "@/utils/icons";
 import IconHome from "@/utils/icons/IconHome";
 
 const NavBar = () => {
   const pathname = usePathname(); // Use usePathname to get the current route
   const nav_items = [
     {
-      id: 3,
-      title: "Resume",
-      route: "/resume",
-      icon: <IconClipbaordDocument />,
+      id: 1,
+      title: "Publications",
+      route: "/publications",
+      icon: <IconBook />,
     },
     {
       id: 0,
       title: "Projects",
       route: "/projects",
       icon: <IconProjects />,
-    },
-    {
-      id: 1,
-      title: "Publications",
-      route: "/publications",
-      icon: <IconBook />,
     },
   ];
 
@@ -35,7 +29,7 @@ const NavBar = () => {
         <div className="flex w-fit items-center space-x-1">
           <IconHome className="size-7 hidden md:block" />
           <Link href={"/"} about="negasihaile" className="font-bold text-3xl">
-            Negasi Haile
+            Negasi Haile Abadi
           </Link>
         </div>
       </div>

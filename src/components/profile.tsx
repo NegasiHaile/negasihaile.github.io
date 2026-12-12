@@ -27,7 +27,9 @@ const Profile = () => {
         ></div>
       </div>
       <div className="flex w-fit md:w-full md:justify-center">
-        <div className=" row-start-3 w-fit space-y-2 md:space-y-5 md:py-5 items-center px-3">
+        {/* Mobile: links spread evenly over the bottom 90% of the photo's
+            height (h-48 = 12rem; top padding 1.2rem = 10%) beside it. */}
+        <div className="flex flex-col justify-between h-48 pt-[1.2rem] md:h-auto md:block w-fit md:space-y-5 md:py-5 px-3">
           {social_accounts.map((account, i) => {
             // if (i > 4) return null;
             return (

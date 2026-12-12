@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
+  <rect width="28" height="28" fill="#F20505"/>
+  <!-- white "D" -->
+  <path fill="#FFFFFF" d="M5 5H14A8.5 8.5 0 0 1 14 22H5Z"/>
+  <!-- red counter of the D -->
+  <path fill="#F20505" d="M9 9H13.5A4.5 4.5 0 0 1 13.5 18H9Z"/>
+  <!-- break in the left stroke, with the bar stepping into the counter -->
+  <rect x="5" y="12" width="4.5" height="3.5" fill="#F20505"/>
+  <rect x="9.5" y="12" width="5.5" height="3.5" fill="#FFFFFF"/>
+</svg>

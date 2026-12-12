@@ -10,7 +10,7 @@ export const OG_IMAGE = {
   width: 426,
   height: 585,
   type: "image/png" as const,
-  alt: "Negasi Haile Abadi - Software Engineer & Data Scientist",
+  alt: "Negasi Haile Abadi - Natural Language Processing | Health AI",
 };
 
 export const PERSON = {
@@ -19,7 +19,7 @@ export const PERSON = {
   familyName: "Abadi",
   additionalName: "Haile",
   alternateNames: ["Negasi Haile", "Negasi Abadi"],
-  title: "Software Engineer & Data Scientist",
+  title: "Natural Language Processing | Health AI",
   tagline:
     "Software Engineer | Data Scientist | Researcher | Digital Healthcare Solutions | Health AI | NLP",
   description:
@@ -49,7 +49,8 @@ export const PERSON = {
     "https://github.com/NegasiHaile",
     "https://scholar.google.com/citations?user=mt44ErMAAAAJ&hl=en",
     "https://x.com/NegasiHaileA",
-    "https://www.upwork.com/freelancers/~01556d2b924254de6d",
+    "https://aclanthology.org/people/negasi-haile-abadi/",
+    // "https://www.upwork.com/freelancers/~01556d2b924254de6d",
   ],
   alumniOf: {
     name: "Mekelle University",
@@ -79,6 +80,10 @@ type PageSeoOptions = {
   keywords?: string[];
   type?: "website" | "article";
   image?: string;
+  /** Alt text and size of a non-profile share image. */
+  imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   noIndex?: boolean;
 };
 
@@ -89,6 +94,9 @@ export function createPageMetadata({
   keywords = [],
   type = "website",
   image = PERSON.image,
+  imageAlt,
+  imageWidth,
+  imageHeight,
   noIndex = false,
 }: PageSeoOptions): Metadata {
   const canonicalPath = path.startsWith("/") ? path : `/${path}`;
@@ -131,12 +139,12 @@ export function createPageMetadata({
       images: [
         {
           url: ogImageUrl,
-          width: isProfileImage ? OG_IMAGE.width : 1200,
-          height: isProfileImage ? OG_IMAGE.height : 630,
+          width: isProfileImage ? OG_IMAGE.width : imageWidth ?? 1200,
+          height: isProfileImage ? OG_IMAGE.height : imageHeight ?? 630,
           type: isProfileImage ? OG_IMAGE.type : undefined,
           alt: isProfileImage
             ? OG_IMAGE.alt
-            : `${PERSON.fullName} - ${PERSON.title}`,
+            : imageAlt ?? `${PERSON.fullName} - ${PERSON.title}`,
         },
       ],
     },
@@ -149,7 +157,7 @@ export function createPageMetadata({
           url: ogImageUrl,
           alt: isProfileImage
             ? OG_IMAGE.alt
-            : `${PERSON.fullName} - ${PERSON.title}`,
+            : imageAlt ?? `${PERSON.fullName} - ${PERSON.title}`,
         },
       ],
       creator: "@NegasiHaileA",
@@ -158,7 +166,8 @@ export function createPageMetadata({
       google: PERSON.googleSiteVerification,
     },
     icons: {
-      icon: "/favicon.ico",
+      // src/app/favicon.ico is linked automatically by Next.js.
+      icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
       apple: PROFILE_IMAGE_PATH,
     },
   };

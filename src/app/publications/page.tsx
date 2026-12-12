@@ -1,6 +1,6 @@
 import React from "react";
 import { publications } from "@/data/publications";
-import Publication from "@/components/publication";
+import PublicationList, { NOT_SUBMITTED } from "@/components/publication-list";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
@@ -18,12 +18,14 @@ export const metadata = createPageMetadata({
 });
 
 const Publications = () => {
+  const listed = publications.filter(
+    (item) => !NOT_SUBMITTED.includes(item.status)
+  );
   return (
-    <div className="block space-y-5">
-      {publications.map((item, i) => {
-        return <Publication key={i} publication={item} />;
-      })}
-    </div>
+    <section className="w-full space-y-5 pb-5">
+      <h1 className="uppercase font-bold">Publications ({listed.length})</h1>
+      <PublicationList publications={listed} showSummary />
+    </section>
   );
 };
 

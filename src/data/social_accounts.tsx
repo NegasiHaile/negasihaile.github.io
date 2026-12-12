@@ -1,13 +1,26 @@
 import {
+  IconACLAnthology,
   IconGitHub,
   IconGoogleScholar,
   IconLinkedIn,
-  IconUpwork,
+  // IconUpwork,
   IconX,
   // IconYoutube,
 } from "@/utils/icons";
 
 export const social_accounts = [
+  {
+    id: 3,
+    title: "G-Scholar",
+    link: "https://scholar.google.com/citations?user=mt44ErMAAAAJ&hl=en",
+    icon: <IconGoogleScholar />,
+  },
+  {
+    id: 7,
+    title: "ACL Anthology",
+    link: "https://aclanthology.org/people/negasi-haile-abadi/",
+    icon: <IconACLAnthology />,
+  },
   {
     id: 2,
     title: "LinkedIn",
@@ -21,23 +34,17 @@ export const social_accounts = [
     icon: <IconGitHub />,
   },
   {
-    id: 3,
-    title: "G-Scholar",
-    link: "https://scholar.google.com/citations?user=mt44ErMAAAAJ&hl=en",
-    icon: <IconGoogleScholar />,
-  },
-  {
     id: 5,
     title: "Twitter",
     link: "https://x.com/NegasiHaileA",
     icon: <IconX />,
   },
-  {
-    id: 4,
-    title: "UpWork",
-    link: "https://www.upwork.com/freelancers/~01556d2b924254de6d",
-    icon: <IconUpwork />,
-  },
+  // {
+  //   id: 4,
+  //   title: "UpWork",
+  //   link: "https://www.upwork.com/freelancers/~01556d2b924254de6d",
+  //   icon: <IconUpwork />,
+  // },
   // {
   //   id: 6,
   //   title: "Youtube",

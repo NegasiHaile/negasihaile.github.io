@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { social_accounts } from "@/data/social_accounts";
-import VisitorMap from "@/components/visitor-map";
+import VisitorCounter from "@/components/visitor-counter";
 
 const Footer = () => {
   return (
@@ -18,7 +18,7 @@ const Footer = () => {
           </Link>
         );
       })}
-      <VisitorMap />
+      <VisitorCounter />
     </footer>
   );
 };

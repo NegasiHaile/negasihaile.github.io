@@ -14,8 +14,10 @@ import IconX from "./IconX";
 import IconUpwork from "./IconUpwork";
 import IconGoogleScholar from "./IconGoogleScholar";
 import IconClipbaordDocument from "./IconClipbaordDocument";
+import IconACLAnthology from "./IconACLAnthology";
 
 export {
+  IconACLAnthology,
   IconArrowRipple,
   IconBook,
   IconCollapse,

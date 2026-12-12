@@ -17,8 +17,8 @@ const ProjectsList = ({ display }: ProjectsProps) => {
   return (
     <div className="w-full grid sm:grid-cols-1 md:grid-cols-2 gap-5">
       {/* PROJECT */}
-      {filteredProjects.map((project, index) => (
-        <Project key={project.id} index={index} project={project} />
+      {filteredProjects.map((project) => (
+        <Project key={project.id} project={project} />
       ))}
     </div>
   );
